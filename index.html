@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>VES Connections</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg sticky-top main-nav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="logo.jpg" alt="VES Logo" class="main-logo">
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#vesNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="vesNavbar">
+            <div class="nav-center mx-lg-auto my-3 my-lg-0">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="Search phones, spares..." onkeyup="filterProducts()">
+                </div>
+            </div>
+            
+            <ul class="navbar-nav ms-auto align-items-center gap-2">
+                 <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                 <li class="nav-item"><a class="nav-link" href="phones.html">Phones</a></li>
+                 <li class="nav-item"><a class="nav-link" href="accessories.html">Accessories</a></li>
+                 <li class="nav-item"><a class="nav-link" href="repairs.html">Repairs</a></li>
+    
+                 <li class="nav-item ms-lg-3 d-flex gap-2">
+                     <a href="login.html" class="btn btn-outline-light rounded-pill px-3 btn-sm fw-bold border-opacity-25">Login</a>
+                     <a href="register.html" class="btn btn-success rounded-pill px-3 btn-sm fw-bold shadow-sm">Register</a>
+                 </li>
+             </ul>
+        </div>
+    </div>
+</nav>
+    </header>
+
+    <section class="hero-container">
+         <video autoplay muted loop playsinline class="bg-video">
+             <source src="video.mp4" type="video/mp4">
+         </video>
+
+    <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Professional Phone Services</h1>
+            <p>Sales • Repairs • Accessories • Spare Parts</p>
+        </div>
+    </section>
+    
+    <main class="container">
+<section id="sales" class="py-5 bg-light">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="featured-title">Featured Products</h2>
+            <a href="phones.html" class="text-success fw-bold text-decoration-none small">View All →</a>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card featured-item">
+                <div class="product-badge badge-new">NEW</div>
+                <div class="product-img-container">
+                    <img src="infinix.jpg" alt="Infinix Note 30" class="product-img">
+                </div>
+                <div class="product-details">
+                    <span class="category-label">PHONES</span>
+                    <h3 class="product-title">Infinix Note 40 pro</h3>
+                    <p class="product-price">KSh 30,000</p>
+                    <a href="https://wa.me/254793757451?text=I'm%20interested%20in%20the%20Infinix%20Note%2030" 
+                         class="btn-order-whatsapp">
+                         <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+                     </a>
+                </div>
+            </div>
+
+            <div class="product-card featured-item">
+                <div class="product-badge badge-hot">REFURBISHED</div>
+                <div class="product-img-container">
+                    <img src="phantom.jpg" alt="Samsung Galaxy A24" class="product-img">
+                </div>
+                <div class="product-details">
+                    <span class="category-label">PHONES</span>
+                    <h3 class="product-title">Tecno Phantom X2</h3>
+                    <p class="product-price">KSh 39,999</p>
+                    <a href="https://wa.me/254793757451?text=I'm%20interested%20in%20the%20Infinix%20Note%2030" 
+                         class="btn-order-whatsapp">
+                         <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+                     </a>
+                </div>
+            </div>
+
+            <div class="product-card featured-item">
+                <div class="product-badge badge-sale">NEW</div>
+                <div class="product-img-container">
+                    <img src="necklace.jpg" alt="Fast Charger" class="product-img">
+                </div>
+                <div class="product-details">
+                    <span class="category-label">ACCESSORIES</span>
+                    <h3 class="product-title">Oraimo Necklace 5 Neckband Wireless Earphones</h3>
+                    <p class="product-price">KSh 4,500</p>
+                    <a href="https://wa.me/254793757451?text=I'm%20interested%20in%20the%20Infinix%20Note%2030" 
+                         class="btn-order-whatsapp">
+                         <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+                     </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="why-us" class="py-5 bg-light">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-5" style="color: #1e3a8a;">Why VES Connections?</h2>
+        <div class="row g-4">
+            
+            <div class="col-md-4">
+                <div class="p-4 shadow-sm rounded-4 bg-white h-100 border-top border-4 border-success">
+                    <i class="fa-solid fa-shield-halved fa-3x mb-3 text-success"></i>
+                    <h5 class="fw-bold">Genuine Warranty</h5>
+                    <p>We provide a 12-month local warranty on all smartphones to ensure you are covered.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 shadow-sm rounded-4 bg-white h-100 border-top border-4 border-primary">
+                    <i class="fa-solid fa-truck-fast fa-3x mb-3 text-primary"></i>
+                    <h5 class="fw-bold">Fast Delivery</h5>
+                    <p>Get your device delivered to your doorstep within 24 hours anywhere in Kenya.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 shadow-sm rounded-4 bg-white h-100 border-top border-4 border-warning">
+                    <i class="fa-solid fa-screwdriver-wrench fa-3x mb-3 text-warning"></i>
+                    <h5 class="fw-bold">Expert Repairs</h5>
+                    <p>Our certified technicians use original parts for all screen and battery replacements.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<a href="https://wa.me/254793757451" class="whatsapp-float" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Chat with us</span>
+</a>
+    </main>
+    <section class="py-5 bg-white border-top">
+    <div class="container">
+        <h5 class="text-center mb-4 text-muted fw-bold small text-uppercase" style="letter-spacing: 2px;">Brands We Support</h5>
+        <div class="brand-track d-flex justify-content-between align-items-center opacity-75">
+            <img src="apple.jpg" alt="Apple" class="brand-logo">
+            <img src="samsunglogo.jpg" alt="Samsung" class="brand-logo">
+            <img src="infinixlogo.jpg" alt="Infinix" class="brand-logo">
+            <img src="tecnologo.jpg" alt="Tecno" class="brand-logo">
+            <img src="oppologo.jpg" alt="Oppo" class="brand-logo">
+            <img src="oraimologo.png" alt="Oraimo" class="brand-logo">
+        </div>
+    </div>
+    
+</section>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3" style="color: var(--brand-green);">VES CONNECTIONS</h5>
+                <p class="small text-muted">Your trusted partner for genuine smartphones and expert technical repairs in Nairobi. Quality and speed are our priority.</p>
+                <div class="social-links mt-3">
+                    <a href="#" class="text-white me-3"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fa-brands fa-tiktok fa-lg"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-4 px-md-5">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="index.html" class="text-decoration-none text-muted small">Home</a></li>
+                    <li class="mb-2"><a href="phones.html" class="text-decoration-none text-muted small">Shop Phones</a></li>
+                    <li class="mb-2"><a href="repairs.html" class="text-decoration-none text-muted small">Repair Services</a></li>
+                    <li class="mb-2"><a href="accessories.html" class="text-decoration-none text-muted small">Accessories</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Visit Our Shop</h5>
+                <p class="small text-muted mb-2">
+                    <i class="fa-solid fa-location-dot me-2 text-danger">Jewel Complex Roysambu, Nairobi, Kenya</i> 
+                    
+                </p>
+                <p class="small text-muted mb-2">
+                    <i class="fa-solid fa-phone me-2 text-success">+254 793 757 451</i> 
+                    
+                </p>
+                <p class="small text-muted mb-2">
+                    <i class="fa-solid fa-clock me-2 text-warning">Mon - Sat: 7:00 AM - 8:00 PM</i> 
+                    
+                </p>
+                <p class="small text-muted">
+                    <i class="fa-solid fa-clock me-2 text-warning">Sunday: Closed</i> 
+                    
+                </p>
+            </div>
+        </div>
+
+        <hr class="my-4" style="border-color: #444;">
+
+        <div class="text-center">
+            <p class="small text-muted mb-0">&copy; 2026 VES CONNECTIONS. All rights reserved.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom mt-5 pt-4 border-top border-secondary border-opacity-25">
+    <div class="footer-bottom py-4" style="background-color: #0b1120;">
+    <div class="container text-center">
+        <div class="dev-container mb-2">
+            <span class="text-white-50 small text-uppercase fw-bold letter-spacing">Developed with </span>
+            <i class="fa-solid fa-heart text-danger heartbeat mx-1"></i>
+            <span class="text-white-50 small text-uppercase fw-bold letter-spacing"> by </span>
+            <a href="#" class="dev-brand-name">ANTHONY MAVERICK</a>
+        </div>
+
+        <div class="copyright-container">
+            <p class="mb-0 x-small text-muted">
+                &copy; 2026 <span class="text-white"></span>. All rights reserved.
+            </p>
+        </div>
+    </div>
+</div>
+</div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

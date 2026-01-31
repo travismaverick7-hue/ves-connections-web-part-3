@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repairs | VES Connections</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark nav-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">VES CONNECTIONS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+         <li class="nav-item">
+             <a class="nav-link active" href="index.html">Home</a>
+         </li>
+         <li class="nav-item">
+             <a class="nav-link" href="phones.html">Phones</a>
+         </li>
+         <li class="nav-item"><a class="nav-link" href="accessories.html">Accessories</a></li>
+         <li class="nav-item">
+             <a class="nav-link" href="repairs.html">Repairs</a>
+         </li>
+     </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-light py-5 text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Expert Device Repairs</h1>
+            <p class="lead text-muted">Screen replacements, battery swaps, and software fixes</p>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <div class="row g-5">
+            
+            <div class="col-lg-6">
+                <h3 class="fw-bold mb-4"><i class="fa-solid fa-list-check me-2 text-primary"></i>Estimated Costs</h3>
+                <div class="table-responsive shadow-sm rounded">
+                    <table class="table table-hover bg-white mb-0">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Service</th>
+                                <th>Estimated Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Screen Replacement (Generic)</td><td>From KSh 2,500</td></tr>
+                            <tr><td>Original LCD/OLED</td><td>From KSh 5,500</td></tr>
+                            <tr><td>Battery Replacement</td><td>From KSh 1,500</td></tr>
+                            <tr><td>Charging Port Fix</td><td>From KSh 1,000</td></tr>
+                            <tr><td>Software Flashing</td><td>From KSh 800</td></tr>
+                            <tr><td>Motherboard Repair</td><td>Contact for Quote</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-muted mt-3">* Prices vary based on phone model. Quality guaranteed.</p>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-lg p-4">
+                    <h3 class="fw-bold text-center mb-3">Book a Repair</h3>
+                    <p class="text-center text-muted small mb-4">Fill this in and we will reply on WhatsApp instantly.</p>
+                    
+                    <form id="repairForm">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Your Name</label>
+                            <input type="text" id="customerName" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Phone Model</label>
+                            <input type="text" id="phoneModel" class="form-control" placeholder="e.g. iPhone 13 or Samsung A32" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Issue/Service Needed</label>
+                            <select id="serviceType" class="form-select">
+                                <option value="Broken Screen">Broken Screen</option>
+                                <option value="Battery Issue">Battery Replacement</option>
+                                <option value="Charging Problems">Charging Port Repair</option>
+                                <option value="Water Damage">Water Damage</option>
+                                <option value="Software/Unlocking">Software/Unlocking</option>
+                                <option value="Other">Other (Specify in chat)</option>
+                            </select>
+                        </div>
+                        <button type="button" class="btn btn-success w-100 py-3 fw-bold" onclick="sendToWhatsApp()">
+                            <i class="fa-brands fa-whatsapp me-2"></i>Send Request via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+            </div> 
+
+         </div>
+    </div>
+    <section class="bg-light py-5">
+     <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h3 class="fw-bold text-center mb-4" style="color: #1e3a8a;">Frequently Asked Questions</h3>
+                <div class="accordion shadow-sm" id="repairFAQ">
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                How long do repairs usually take?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#repairFAQ">
+                            <div class="accordion-body">
+                                Most repairs like screen and battery replacements are done within <strong>45 to 90 minutes</strong> while you wait at our shop.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                Do you offer a warranty on repairs?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#repairFAQ">
+                            <div class="accordion-body">
+                                Yes! We provide a <strong>30-days warranty</strong> on all parts we replace, covering any manufacturing defects.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                Do you use original parts?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#repairFAQ">
+                            <div class="accordion-body">
+                                We offer both <strong>Original</strong> and high-quality <strong>Generic</strong> options to fit your budget. We will always explain the difference before starting.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+    <h2 class="accordion-header">
+        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+            Will my iPhone FaceID or True Tone still work after a screen repair?
+        </button>
+    </h2>
+    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#repairFAQ">
+        <div class="accordion-body">
+            <strong>Yes.</strong> We use specialized programmers to transfer your original screen's data to the new one, ensuring that <strong>True Tone</strong> and <strong>FaceID</strong> functionality is preserved.
+        </div>
+    </div>
+</div>
+<div class="accordion-item">
+    <h2 class="accordion-header">
+        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+            My phone isn't charging. Do I need a new battery or a port repair?
+        </button>
+    </h2>
+    <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#repairFAQ">
+        <div class="accordion-body">
+            We offer a <strong>Free Diagnosis</strong>. Often, it's just dirt in the port or a loose connection. We will test your battery health and charging current before recommending any parts.
+        </div>
+    </div>
+</div>
+             </div>
+             </div>
+        </div>
+    </div>
+</section>
+    <div class="container text-center py-4">
+    <div class="d-flex justify-content-center gap-4 flex-wrap opacity-50">
+        <div class="small fw-bold"><i class="fa-solid fa-microchip me-1"></i> Level 3 Motherboard Repair</div>
+        <div class="small fw-bold"><i class="fa-solid fa-droplet-slash me-1"></i> Water Damage Recovery</div>
+        <div class="small fw-bold"><i class="fa-solid fa-mobile-screen me-1"></i> Glass Laminating</div>
+    </div>
+</div>
+
+    <section class="bg-dark text-white py-5 mt-5">
+        <div class="container text-center">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <i class="fa-solid fa-bolt-lightning fa-3x mb-3 text-warning"></i>
+                    <h5>Quick Service</h5>
+                    <p class="small opacity-75">Most repairs done within 1-2 hours.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fa-solid fa-shield-halved fa-3x mb-3 text-success"></i>
+                    <h5>Warranty Provided</h5>
+                    <p class="small opacity-75">We give a warranty on all major parts.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fa-solid fa-microchip fa-3x mb-3 text-info"></i>
+                    <h5>Genuine Parts</h5>
+                    <p class="small opacity-75">We use high-quality replacement parts.</p>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3" style="color: var(--brand-green);">VES CONNECTIONS</h5>
+                <p class="small text-muted">Your trusted partner for genuine smartphones and expert technical repairs in Nairobi. Quality and speed are our priority.</p>
+                <div class="social-links mt-3">
+                    <a href="#" class="text-white me-3"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fa-brands fa-tiktok fa-lg"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-4 px-md-5">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="index.html" class="text-decoration-none text-muted small">Home</a></li>
+                    <li class="mb-2"><a href="phones.html" class="text-decoration-none text-muted small">Shop Phones</a></li>
+                    <li class="mb-2"><a href="repairs.html" class="text-decoration-none text-muted small">Repair Services</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Visit Our Shop</h5>
+                <p class="small text-muted mb-2">
+                    <i class="fa-solid fa-location-dot me-2 text-danger"> Luthuli Avenue, Nairobi, Kenya</i> 
+                </p>
+                <p class="small text-muted mb-2">
+                    <i class="fa-solid fa-phone me-2 text-success">+254 793 757 451</i> 
+                </p>
+                <p class="small text-muted mb-2">
+                    <i class="fa-solid fa-clock me-2 text-warning">Mon - Sat: 8:00 AM - 7:00 PM</i>  
+                </p>
+                <p class="small text-muted">
+                    <i class="fa-solid fa-clock me-2 text-warning">Sunday: Closed</i> 
+                </p>
+            </div>
+        </div>
+
+        <hr class="my-4" style="border-color: #444;">
+
+        <div class="text-center">
+            <p class="small text-muted mb-0">&copy; 2026 VES CONNECTIONS. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories | VES Connections</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg main-nav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="logo.jpg" alt="VES Logo" class="main-logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto gap-2">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="phones.html">Phones</a></li>
+                <li class="nav-item"><a class="nav-link" href="accessories.html">Accessories</a></li>
+                <li class="nav-item"><a class="nav-link" href="repairs.html">Repairs</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <div class="container my-5">
+        <div class="row">
+            <aside class="col-lg-3 mb-4">
+                <div class="card border-0 shadow-sm p-3 sticky-top" style="top: 90px;">
+                    <h5 class="fw-bold mb-3">Filter Accessories</h5>
+                    <div class="mb-3">
+                        <input type="text" id="accSearch" class="form-control" placeholder="Search..." onkeyup="filterAcc()">
+                    </div>
+                    <h6 class="fw-bold small text-muted text-uppercase">Category</h6>
+                    <div class="d-flex flex-column gap-2">
+                        <button class="btn btn-outline-secondary btn-sm text-start" onclick="filterCat('All')">All Items</button>
+                        <button class="btn btn-outline-secondary btn-sm text-start" onclick="filterCat('Power')">Chargers & Cables</button>
+                        <button class="btn btn-outline-secondary btn-sm text-start" onclick="filterCat('Audio')">Earbuds & Headphones</button>
+                        <button class="btn btn-outline-secondary btn-sm text-start" onclick="filterCat('Protection')">Cases & Glass</button>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="col-lg-9">
+                <div class="row g-3" id="accGrid">
+                    
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Power">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="Oraimo.jpg" class="card-img-top p-3" alt="Oraimo Charger">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo 20W Fast Charger</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 1,500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo 20W Charger', '1,500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="Buds.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo Space Buds</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 12,000</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Samsung Buds 2 Pro', '12,000')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="boom.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo Heavy Bass Boom Speaker </h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 15,000</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo Heavy Bass Boom Speaker', '15,000')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="necklace.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo Necklace 5 Neckband Wireless Earphones</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 4,500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo Necklace 5 Neckband Wireless Earphones', '4,500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="ocd.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo OCD-C53 Type C Data Cable</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('OCD-C53 Type C Data Cable', '500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="powerbank.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo Slice Link 10000mAh 12W Power Bank</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 2,500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo Slice Link 10000mAh 12W Power Bank', '2,500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="necklacelite.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">oraimo Necklace Lite Call Vibration Wireless Headphones</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 2,800</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('oraimo Necklace Lite Call Vibration Wireless Headphones', '2,800')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="trumpet.jpeg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo Trumpet 3 HIFI Audio In-Ear Headphones</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 850</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo Trumpet 3 HIFI Audio In-Ear Headphones', '850')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="oraimowatch.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">oraimo Watch 5 Lite 2.01" HD IP68 Smart Watch</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 4,500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('oraimo Watch 5 Lite 2.01 HD IP68 Smart Watch', '4,500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="oraimomouse.webp" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo OF-M10 Smart Mouse P 1200 DPI Wireless Mouse</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 1000</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo OF-M10 Smart Mouse P 1200 DPI Wireless Mouse', '1000')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="robustline.webp" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo RobustLine 2A 1M Micro-USB Cable</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo RobustLine 2A 1M Micro-USB Cable', '500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="powersleek.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo PowerCube 12 Sleek 12W Wall Charger Kit</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 1200</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('oraimo PowerCube 12 Sleek 12W Wall Charger Kit', '1200')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="firefly.webp" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo Firefly 3 10W Fast Charging Charger Kit (OCW-U66S)</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 1200</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo Firefly 3 10W Fast Charging Charger Kit (OCW-U66S)', '1200')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="ocdl53.png" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo iPhone Cable OCD-L53</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Oraimo iPhone Cable OCD-L53', '500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="robustlinec2c.webp" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo RobustLine 60W Type-C to Type-C Cable</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 500</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('oraimo RobustLine 60W Type-C to Type-C Cable', '500')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 acc-card" data-category="Audio">
+                        <div class="card h-100 border-0 shadow-sm product-hover">
+                            <img src="Buds.jpg" class="card-img-top p-3" alt="Airpods">
+                            <div class="card-body p-2 text-center">
+                                <h6 class="fw-bold mb-1" style="font-size: 0.85rem;">Oraimo Space Buds</h6>
+                                <p class="text-success fw-bold mb-2" style="font-size: 0.9rem;">KSh 12,000</p>
+                                <button class="btn btn-dark btn-sm w-100" onclick="orderAcc('Samsung Buds 2 Pro', '12,000')">
+                                    <i class="fa-brands fa-whatsapp me-1"></i> Order
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <footer class="accessories-footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <p class="footer-description">
+                    Your premier destination for genuine mobile accessories and expert technical support. Quality guaranteed.
+                </p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <h6 class="footer-heading">Categories</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Chargers</a></li>
+                    <li><a href="#">Audio</a></li>
+                    <li><a href="#">Protection</a></li>
+                    <li><a href="#">Power Banks</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2">
+                <h6 class="footer-heading">Support</h6>
+                <ul class="footer-links">
+                    <li><a href="repairs.html">Repair Service</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h6 class="footer-heading">Visit Our Store</h6>
+                <p class="footer-contact-item">
+                    <i class="fa-solid fa-location-dot"></i> Nairobi, Kenya (Ves Connections Limited)
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fa-solid fa-phone"></i> +254 793 757 451
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom mt-5">
+            <p>&copy; 2026 VES Connections. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+<button id="backToTop" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
